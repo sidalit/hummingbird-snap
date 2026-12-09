@@ -33,6 +33,7 @@ apps:
       - audio-playback
       - home
       - network
+      - network-status
       - removable-media
     environment:
       PATH: $SNAP/bin:$SNAP/usr/bin:$PATH
