@@ -3,13 +3,3 @@
 @@ -348 +348 @@
 -        let server = crate::RUNTIME.block_on(Server::new("org.mailliw.hummingbird", server))?;
 +        let server = crate::RUNTIME.block_on(Server::new("hummingbird", server))?;
---- a/src/devices/builtin/cpal.rs
-+++ b/src/devices/builtin/cpal.rs
-@@ -35,3 +35,3 @@
-         Self {
--            host: cpal::default_host(),
-+            host: cpal::host_from_id(cpal::HostId::Alsa).expect("ALSA host is available"),
-         }
-@@ -43 +43 @@
--        self.host = cpal::default_host();
-+        self.host = cpal::host_from_id(cpal::HostId::Alsa).expect("ALSA host is available");

@@ -34,6 +34,7 @@ apps:
       - home
       - network
       - network-status
+      - pipewire
       - removable-media
     environment:
       PATH: $SNAP/bin:$SNAP/usr/bin:$PATH

@@ -37,6 +37,7 @@ Manage your library and preferences in the app. There are no `snap set` options.
 
 | Optional access | Command |
 | --- | --- |
+| Direct PipeWire output | `sudo snap connect hummingbird:pipewire` |
 | Music on removable storage | `sudo snap connect hummingbird:removable-media` |
 
 Last.fm requires your own API credentials, supplied as `LASTFM_API_KEY` and `LASTFM_API_SECRET` when launching Hummingbird.
