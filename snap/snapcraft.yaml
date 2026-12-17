@@ -28,7 +28,8 @@ apps:
   hummingbird:
     command: bin/hummingbird-launch
     extensions: [gnome]
-    slots: [mpris]
+    slots:
+      - mpris
     plugs:
       - audio-playback
       - home
