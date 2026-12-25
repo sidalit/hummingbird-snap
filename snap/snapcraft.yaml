@@ -8,6 +8,18 @@ description: |
   Hummingbird is a music player with a searchable library, playlists, lyrics,
   ReplayGain, themes and desktop media controls. Play FLAC, MP3, Ogg Vorbis,
   Opus, AAC and WAV files, with optional Last.fm scrobbling.
+
+  **Getting started**
+
+  Open Hummingbird from your application menu and add your music folders in
+  its settings.
+
+  **Access**
+
+  Hummingbird can play music from your home directory. For direct PipeWire
+  output, run:
+
+     sudo snap connect hummingbird:pipewire
 license: Apache-2.0
 grade: stable
 confinement: strict
